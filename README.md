@@ -1,9 +1,13 @@
-# **Hey There!**
+# Bryan Hunt
 
-🎓 Computer science student at the University of Tennessee, Chattanooga 🕊️ with a knack for turning algorithms into action. Currently sporting a solid GPA of 3.10 as I navigate through the maze of code and classes.
+I build software for teams that work across inboxes, catalogs, and CRMs. I graduated from the University of Tennessee at Chattanooga with a B.S. in Computer Science, focused on Software Systems.
 
-💻 I'm deeply engaged in honing my skills in Python, quickly diving into data science, and exploring the vast world of software engineering. From dissecting algorithms to crafting elegant solutions, I'm always eager to push the boundaries of my knowledge.
+**[View my portfolio](https://bryan-hunt-portfolio.vercel.app/)** · [Résumé](https://bryan-hunt-portfolio.vercel.app/resume) · [LinkedIn](https://www.linkedin.com/in/bryan-hunt-447766172)
 
-📚 Outside of the tech world, you'll find me riding my vintage stand up JetSki on the Old Hickory Lake, collaborating on coding projects with classmates, or cheering on our UTC Mocs 🏈. Balancing academics with extracurriculars keeps me grounded and motivated.
+## Selected work
 
-🚀 I am always down to collaborate on projects. I find teamwork and knowledge learned as a group to be extremely valuable to not only me, but everyone envolved. If you ever want to team-up on any group projects, feel free to drop me a message. 🌟
+- [RoveSpec Marine brokerage workspace](https://bryan-hunt-portfolio.vercel.app/projects/ai-brokerage-platform) — extracts vessel details from prospecting emails, gives staff a review step before outreach, and syncs deals to HubSpot.
+- [RoveSpec Shopify storefront](https://bryan-hunt-portfolio.vercel.app/projects/headless-ecommerce) — a Next.js storefront with vehicle fitment filters and validated supplier catalog imports.
+- [EB Marine service lookup](https://bryan-hunt-portfolio.vercel.app/projects/marine-service-lookup) — helps shop staff find maintenance packages and Shopmonkey service IDs from a Mercury engine serial number.
+
+Away from the keyboard, I ride a vintage stand-up Jet Ski on Old Hickory Lake and cheer for the UTC Mocs.
